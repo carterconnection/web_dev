@@ -44,20 +44,21 @@
         <aside class="quote-card">
           <h2>Request a Proposal</h2>
           <p>Tell us about your pool cleaning company and we’ll send a custom web plan.</p>
-          <form>
+          <form id="lead-form">
             <label>
               Name
-              <input type="text" placeholder="Your name" required />
+              <input type="text" name="name" placeholder="Your name" required />
             </label>
             <label>
               Email
-              <input type="email" placeholder="you@email.com" required />
+              <input type="email" name="email" placeholder="you@email.com" required />
             </label>
             <label>
               Service Area
-              <input type="text" placeholder="City / Zip" required />
+              <input type="text" name="serviceArea" placeholder="City / Zip" required />
             </label>
             <button type="submit" class="btn">Send Request</button>
+            <p id="form-status" class="form-status" aria-live="polite"></p>
           </form>
         </aside>
       </div>

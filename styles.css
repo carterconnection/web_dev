@@ -309,3 +309,18 @@ cite {
     align-items: flex-start;
   }
 }
+
+.form-status {
+  margin: 0.25rem 0 0;
+  font-size: 0.85rem;
+  color: var(--slate-600);
+  min-height: 1.2em;
+}
+
+.form-status.success {
+  color: #0f8a4b;
+}
+
+.form-status.error {
+  color: #b42318;
+}
